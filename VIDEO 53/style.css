@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    background-color: black;
+}
+.main{
+    background-image: url(photos/BG.JPG.jpeg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size:max(1200px, 100vw);
+    height: 80vh;
+    position: relative; 
+}
+.main .box {
+    height: 80vh;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    background-color: black;
+    opacity: 0.69;
+}
+nav{
+    display: flex;  
+    max-width: 60vw;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    
+}
+nav img{
+    color: red;
+    width: 150px;
+    position: relative;
+    z-index: 10;
+}
+nav button{
+    position: relative;
+    z-index: 10;
+}
+.hero{
+    font-family: "Martel Sans", sans-serif;   
+    height: calc(100% - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative; 
+    gap: 23px;
+    padding: 0  30px;
+}
+
+.hero> :nth-child(1){
+    font-weight: bolder;
+    font-size: 60px;
+    text-align: center;
+}
+.hero> :nth-child(2){
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center;
+}
+.hero> :nth-child(3){
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+}
+.separation{
+    height: 7px;
+    background-color: rgb(100, 90, 90);
+   
+}
+.btn{
+    padding: 3px 8px;
+    font: weight 400px;
+    background-color:rgba(134, 114, 114, 0.212);
+    color: white;
+    border: 1px solid white;
+    border-radius: 3px;
+    cursor: pointer;
+
+}
+.btn-red{
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+}
+.btn-red-sm{
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+    font-weight: 400;
+}
+.hero-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+.main input{
+    padding: 7px 91px 8px 14px;
+    color: white;
+    font-weight: 900;
+    font-size: 12px;
+    border-radius: 4px;
+    background-color: rgba(23, 23,23 ,0.7);
+    border: 1px solid rgba(204, 198, 198, 0.5);
+}
+.first{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    max-width:60vw;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    padding: 5%;
+}
+@media screen and (max-width:1300px){
+    
+    .first{
+        flex-wrap: wrap;
+    }
+    .hero> :nth-child(1) {
+        font-size: 32px;
+    }
+    .hero> :nth-child(2){
+        font-size: 18px;
+    }
+    .hero> :nth-child(3){
+        font-size: 18px;
+    }
+    nav{
+        max-width: 90vw;
+    }
+    .hero-button{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    
+}
+    footer{
+    max-width: 90vw;
+}
+    .faq h2{
+    text-align: center;
+    font-size: 32px;
+}
+}
+.secimg img{
+    width: 15vw;
+    height: 40vh;
+    padding: 5%;
+}
+
+section.first > div{
+    display: flex;
+    flex-direction: column;
+    padding: 34px 0;
+}  
+section.first > div :nth-child(1){
+    font-size: 48px;
+    font-weight: bolder;
+}
+section.first > div :nth-child(2){
+    font-size: 20px;
+    font-weight: bolder;
+}
+.faq h2{
+    text-align: left;
+    padding: 0px 140px ;
+    font-size: 25px;
+
+}
+.faq{
+    background-color: black;
+    color: white;
+    padding: 34px;
+    font-size: 24px;
+    
+}
+.faqbox:hover{
+    background-color: rgb(88, 86, 86);
+}
+.faqbox{
+cursor: pointer;
+display: flex;
+background-color: rgba(80, 76, 76, 0.719);
+padding: 24px;
+max-width: 70vw;
+margin: 34px auto;
+justify-content: space-between;
+}
+
+footer{
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+    padding: 14px;
+}
+footer .questions{
+    padding: 34px 0px;
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+    
+}
+@media screen and (max-width:1300px){
+    
+   .footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+    
+}
+.footer-item{
+    align-items: center;
+}
+}
+.footer a{
+    font-size: 13px;
+    color: white;
+}
+.footer-item{
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    align-items: center;
+}
+
